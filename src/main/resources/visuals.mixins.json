@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "ru.visuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HandMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
